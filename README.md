@@ -62,7 +62,7 @@ The interface is in Brazilian Portuguese. The code is plain HTML, CSS and JavaSc
 - A small copy button after each phone number and each e-mail.
 - Search by name, number, e-mail or condo; filter by "Vínculo"; **export** what's on screen as an Excel spreadsheet (CSV).
 - Competitor and contract end date. The card turns red when the contract ends within 90 days.
-- A timeline of notes, with the date and author added automatically. Notes can be edited, and a small copy icon at the top right of each note copies its text.
+- A "Histórico de contato" (contact history) of notes, with the date and author added automatically. Notes can be edited, and a small copy icon at the top right of each note copies its text.
 - An automatic change log with update frequency statistics.
 - A duplicate warning while typing a name that looks like an existing condo.
 - A green **SULTS** toggle in the panel header. When on, the card shows a green **S** badge next to the name of whoever edited it last.
